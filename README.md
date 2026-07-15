@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Roshan 👋
 
 <!--
 **RTailor2301/RTailor2301** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I'm currently working on a self-hosted recommendation engine to host on a Linux server along with my other media. I'm also building my portfolio website while learning TypeScript. Check out my other projects and message me if you have any questions!
+
+[Connect with me on LinkedIn!](https://www.linkedin.com/in/roshan-tailor/)
